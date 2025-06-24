@@ -1,0 +1,1 @@
+RoRegion is a Roblox-related extension that does not collect, store, or share any personal data or information from its users.
